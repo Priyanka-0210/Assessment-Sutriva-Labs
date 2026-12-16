@@ -1,0 +1,13 @@
+# Original supplied assessment files (excluded from git)
+orders.csv
+carrier_tracking.csv
+support_chat.txt
+Dispute_Guidelines.md
+Use_Case_Brief.md
+
+# Python caches & virtual environments
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
